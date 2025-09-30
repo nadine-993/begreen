@@ -1,0 +1,308 @@
+
+    .body{
+    margin :0;
+    
+font-family:Arial ;
+}
+
+.navbar-header p{
+ 
+    float:left;
+    margin-top:4%;
+    border-bottom: 3px solid black;
+}
+.divider{
+    margin-top:10px;
+}
+.body-container{
+    width: 1200px;
+    margin-left:250px;
+}
+.table.table-sm.table-striped{
+    border: 2px solid black;
+}
+.table.table-sm.table-striped th{
+    background-color: #01252C;
+    color: white;
+}
+.modal-dialog.modal-dialog-scrollable{
+    overflow-y: scroll;
+     max-height:90%;
+      max-width: 70%;
+       margin-top: 50px; 
+       margin-bottom:50px;
+}
+
+.btn.btn-outline-primary{
+    width:100px}
+     
+      .btn-circle.btn-sm {
+        width: 20px;
+        height: 20px;
+        padding: 6px 0px;
+        border-radius: 10px;
+        font-size: 8px;
+        text-align: center;
+    }
+     .modal{
+        display:none;
+         position:fixed;
+         z-index:1;
+         padding-top:100px;
+         left:0;
+         top:0;
+         width:100%;
+         height:100%;
+         overflow:auto;
+         background-color:rgb(0,0,0);
+         background-color:rgba(0,0,0,0.4);
+         background-size: cover;
+
+     }
+     .modal-content{
+         background-color:#fefefe;
+         margin:auto;
+         padding:20px;
+         border:1px solid #888;
+         width:80%;
+     }
+     .close{
+         color:#aaaaaa;
+         float:right;
+         font-size:28px;
+         font-weight:bold;
+     }
+     .close:hover,
+     .close:focus{
+         color:#000;
+         text-decoration:none;
+         cursor:pointer;
+
+     }
+
+     .close1{
+      color:#aaaaaa;
+      float:right;
+      font-size:28px;
+      font-weight:bold;
+  }
+  .close1:hover,
+  .close1:focus{
+      color:#000;
+      text-decoration:none;
+      cursor:pointer;
+
+  }
+
+  .close2{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close2:hover,
+.close2:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+  .close3{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close3:hover,
+.close3:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+
+ .close4{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close4:hover,
+.close4:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+  .close5{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close5:hover,
+.close5:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+  .close6{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close6:hover,
+.close6:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+  .close7{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close7:hover,
+.close7:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+  .close8{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close8:hover,
+.close8:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+  .close9{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.close9:hover,
+.close9:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+ .closeacc{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.closeacc:hover,
+.closeacc:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+ .closepass{
+    color:#aaaaaa;
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+}
+.closepass:hover,
+.closepass:focus{
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+
+}
+
+     * {
+        box-sizing: border-box;
+      }
+      
+    input[type=text], select, textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        resize: vertical;
+      }
+    label {
+        padding: 12px 12px 12px 0;
+        display: inline-block;
+      }
+    
+    input[type=checkbox]{
+        border: 1px solid #ccc;
+        margin-left:20%;
+        }
+     .col-25 {
+        float: left;
+        width: 25%;
+        margin-top: 6px;
+        
+      }
+      
+    .col-75 {
+        float: left;
+        width: 40%;
+        margin-top: 6px;
+      }
+	 
+
+      .row:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+      input[type=submit] {
+        background-color: #4CAF50;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        float: right;
+        margin-top:20px;
+      }
+   /* responsive media queries */
+   @media screen and (max-width:1500px){
+	   .card{
+		   width:20%;
+	   }
+   }
+   
+    
+   /* responsive media queries */
+   @media screen and (max-width:800px)
+   {
+	   .heading{
+		   padding:20px;
+		   font-size:20px;
+	   }
+	   .card{
+		   width:90%
+	   }
+   }
+	
+
+
+
+
+
+      
+  
+   
+   
+
+

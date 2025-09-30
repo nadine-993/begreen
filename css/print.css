@@ -1,0 +1,23 @@
+body{
+        width: 21cm;
+        height: 29.7cm;
+        margin: 30mm 45mm 30mm 45mm; 
+		border: solid black;
+		border-width: thin;
+        /* change the margins as you want them to be. */
+   }
+h3{
+	text-align:center;
+   }
+   
+table{
+}
+
+   @media print {
+    body{
+        width: 21cm;
+        height: 29.7cm;
+        margin: 0 0 0 0 ; 
+        /* change the margins as you want them to be. */
+   } 
+}
